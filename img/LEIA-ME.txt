@@ -1,0 +1,6 @@
+Salve as fotos dos advogados nesta pasta com os seguintes nomes:
+
+- foto-hero.jpg       → Foto da dupla no escritório escuro (pose 2)
+- foto-equipe.jpg     → Foto da dupla na mesa (pose 1)
+- foto-dr-erivaldo.jpg → Foto individual do Dr. Erivaldo (foto 2, cabelo curto)
+- foto-dra-bruna.jpg  → Foto individual da Dra. Bruna (foto 3, cabelo longo)
